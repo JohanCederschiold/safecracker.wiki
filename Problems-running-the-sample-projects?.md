@@ -1,0 +1,1 @@
+One reason could be that the resources folder (images more specifically) is not on the build path. 
